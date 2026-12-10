@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-09T08:52:08.299Z",
+  "exported_at": "2026-12-10T12:21:30.365Z",
   "tables": {
     "products": [
       {
@@ -2345,6 +2345,62 @@
         "cost_price": 25,
         "purchased_at": "2026-12-08",
         "created_at": "2026-12-08T06:55:15.667815+00:00"
+      },
+      {
+        "id": "f071f461-65bb-45be-96ce-1d4da38df0e8",
+        "variant_id": "4b4b35be-13f2-4329-a8d2-c227065aa56d",
+        "quantity": 1,
+        "cost_price": 35,
+        "purchased_at": "2026-12-09",
+        "created_at": "2026-12-09T09:39:14.644647+00:00"
+      },
+      {
+        "id": "63c36916-b2fc-45ab-b90f-f26d04f0b934",
+        "variant_id": "4b4b35be-13f2-4329-a8d2-c227065aa56d",
+        "quantity": 1,
+        "cost_price": 25,
+        "purchased_at": "2026-12-09",
+        "created_at": "2026-12-09T09:39:54.824537+00:00"
+      },
+      {
+        "id": "46c9439d-bc99-476c-b534-053d9b09244a",
+        "variant_id": "642f4eec-bf01-412b-b343-4f557a76ae31",
+        "quantity": 1,
+        "cost_price": 25,
+        "purchased_at": "2026-12-09",
+        "created_at": "2026-12-09T09:40:40.641396+00:00"
+      },
+      {
+        "id": "046c6f7c-1d5f-4df0-ab1c-d8d8337acc27",
+        "variant_id": "a1ec4215-ca01-4000-ba33-674381128c74",
+        "quantity": 2,
+        "cost_price": 25,
+        "purchased_at": "2026-12-09",
+        "created_at": "2026-12-09T09:42:43.749512+00:00"
+      },
+      {
+        "id": "c6b57bd9-f6b0-4c38-ad68-3a2203a0f1c4",
+        "variant_id": "6ed2f0cc-ffe7-4378-bfa2-80fa53067f73",
+        "quantity": 3,
+        "cost_price": 25,
+        "purchased_at": "2026-12-09",
+        "created_at": "2026-12-09T11:47:04.638192+00:00"
+      },
+      {
+        "id": "5d93d088-b943-4cfd-bc34-6b6cfdcd7a78",
+        "variant_id": "163fdd0e-cdab-459e-8c00-df6df6012929",
+        "quantity": 1,
+        "cost_price": 25,
+        "purchased_at": "2026-12-09",
+        "created_at": "2026-12-09T11:47:15.240122+00:00"
+      },
+      {
+        "id": "ab05aca2-c491-4211-8853-9ac1db15a047",
+        "variant_id": "b1067d83-772b-457c-ba48-7577e01f7b4a",
+        "quantity": 1,
+        "cost_price": 25,
+        "purchased_at": "2026-12-09",
+        "created_at": "2026-12-09T11:47:23.362541+00:00"
       }
     ],
     "sale_records": [
@@ -5403,6 +5459,110 @@
         "sell_price": 35,
         "sold_at": "2026-12-09",
         "created_at": "2026-12-09T08:50:08.824392+00:00"
+      },
+      {
+        "id": "a420eb82-c28a-46d6-864d-4953d4b78a77",
+        "variant_id": "fcf11528-4964-4a94-a9ce-15b015762457",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-09",
+        "created_at": "2026-12-09T09:13:17.251083+00:00"
+      },
+      {
+        "id": "9ec5d3a8-62b9-4684-93f7-a16f85332084",
+        "variant_id": "b862f6a0-0be0-4b32-9185-cbd36c2a21dc",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-09",
+        "created_at": "2026-12-09T09:25:22.684629+00:00"
+      },
+      {
+        "id": "382d88ba-8f82-422d-9239-c4174e38f1a3",
+        "variant_id": "2bf7ce6c-35fb-4b68-ad72-af8b837b5ab6",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-09",
+        "created_at": "2026-12-09T09:34:38.945256+00:00"
+      },
+      {
+        "id": "b5204915-ec17-4207-acbd-6b74cffc31d2",
+        "variant_id": "dc6b3a4c-5252-43c0-b6ee-c2ee0c031e15",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-09",
+        "created_at": "2026-12-09T09:38:46.566476+00:00"
+      },
+      {
+        "id": "c3a1fa8a-29e0-432f-87fc-713fc31858b5",
+        "variant_id": "7ef99b58-4909-4927-8554-d648ee2b8f0a",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-09",
+        "created_at": "2026-12-09T09:42:04.234701+00:00"
+      },
+      {
+        "id": "122bbb70-4b7a-4c62-b404-24a6d614f2d1",
+        "variant_id": "6ed2f0cc-ffe7-4378-bfa2-80fa53067f73",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-09",
+        "created_at": "2026-12-09T12:04:29.285592+00:00"
+      },
+      {
+        "id": "c41a5fcd-c71a-436d-b9d6-66680704ad4c",
+        "variant_id": "7ef99b58-4909-4927-8554-d648ee2b8f0a",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-10",
+        "created_at": "2026-12-10T10:27:39.430967+00:00"
+      },
+      {
+        "id": "8497a85f-55e3-41c0-8fd5-b5186de82670",
+        "variant_id": "334e772e-d9e7-4f7a-8950-a873940fae55",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-10",
+        "created_at": "2026-12-10T10:27:49.102647+00:00"
+      },
+      {
+        "id": "b1bc6c7c-1afb-475a-8f49-ee9a5ac9d6c3",
+        "variant_id": "a1ec4215-ca01-4000-ba33-674381128c74",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-10",
+        "created_at": "2026-12-10T10:28:07.995785+00:00"
+      },
+      {
+        "id": "ad019860-510c-4bb7-9f06-16644f47f57d",
+        "variant_id": "0333f217-2a21-4854-837e-d3f952b6e9c9",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-10",
+        "created_at": "2026-12-10T10:28:18.083513+00:00"
+      },
+      {
+        "id": "004df0ff-159f-43d1-8de4-1a6a07433118",
+        "variant_id": "642f4eec-bf01-412b-b343-4f557a76ae31",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-10",
+        "created_at": "2026-12-10T10:28:33.420776+00:00"
+      },
+      {
+        "id": "85efbb3d-16e5-45d7-8840-b0f454f5ebc0",
+        "variant_id": "fcf11528-4964-4a94-a9ce-15b015762457",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-10",
+        "created_at": "2026-12-10T10:30:20.076883+00:00"
+      },
+      {
+        "id": "f72c3daa-17a8-405a-abc6-4db76c8776ee",
+        "variant_id": "cd586619-b837-44da-b6ed-c89462094c1d",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-10",
+        "created_at": "2026-12-10T10:39:29.493245+00:00"
       }
     ],
     "stock_corrections": [
@@ -5710,6 +5870,15 @@
         "reason": null,
         "corrected_at": "2026-12-03",
         "created_at": "2026-12-03T07:33:45.92284+00:00",
+        "cost_per_unit": 35
+      },
+      {
+        "id": "7086a1c3-504a-4ef1-8fca-097377a608a9",
+        "variant_id": "4b4b35be-13f2-4329-a8d2-c227065aa56d",
+        "adjustment": -1,
+        "reason": null,
+        "corrected_at": "2026-12-09",
+        "created_at": "2026-12-09T09:39:40.854315+00:00",
         "cost_per_unit": 35
       }
     ],
@@ -6253,6 +6422,16 @@
         "reason": null,
         "refunded_at": "2026-12-05",
         "created_at": "2026-12-05T10:25:53.128153+00:00"
+      },
+      {
+        "id": "feb33221-2fcb-4fef-a1fd-ac558fe155a9",
+        "sale_record_id": "866685e8-e945-4d46-b2bb-19000bd18cf6",
+        "variant_id": "dc6b3a4c-5252-43c0-b6ee-c2ee0c031e15",
+        "quantity": 1,
+        "refund_price": 35,
+        "reason": null,
+        "refunded_at": "2026-12-10",
+        "created_at": "2026-12-10T10:17:49.027693+00:00"
       }
     ],
     "audit_log": [
@@ -13284,6 +13463,204 @@
         "record_id": "c36ebe92-104c-4c6c-904d-27a74eb50c71",
         "description": "Created record in sale_records",
         "created_at": "2026-12-09T08:50:08.824392+00:00"
+      },
+      {
+        "id": "513ea4c2-7fe6-4c60-ae07-0c3c3eee3331",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "sale_records",
+        "record_id": "a420eb82-c28a-46d6-864d-4953d4b78a77",
+        "description": "Created record in sale_records",
+        "created_at": "2026-12-09T09:13:17.251083+00:00"
+      },
+      {
+        "id": "55c3038e-f192-498e-adf0-a198ab9e5bcd",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "sale_records",
+        "record_id": "9ec5d3a8-62b9-4684-93f7-a16f85332084",
+        "description": "Created record in sale_records",
+        "created_at": "2026-12-09T09:25:22.684629+00:00"
+      },
+      {
+        "id": "61ac1d3c-5164-4f8e-b7eb-7bd8e165bad8",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "sale_records",
+        "record_id": "382d88ba-8f82-422d-9239-c4174e38f1a3",
+        "description": "Created record in sale_records",
+        "created_at": "2026-12-09T09:34:38.945256+00:00"
+      },
+      {
+        "id": "766f1665-b219-443a-a785-e86523f9cdbd",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "sale_records",
+        "record_id": "b5204915-ec17-4207-acbd-6b74cffc31d2",
+        "description": "Created record in sale_records",
+        "created_at": "2026-12-09T09:38:46.566476+00:00"
+      },
+      {
+        "id": "0fb577c1-c0b9-496c-bde2-d2c15a7f82b9",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "purchase_batches",
+        "record_id": "f071f461-65bb-45be-96ce-1d4da38df0e8",
+        "description": "Created record in purchase_batches",
+        "created_at": "2026-12-09T09:39:14.644647+00:00"
+      },
+      {
+        "id": "7ca692e6-e70b-4dce-a216-a6f191a724a6",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "stock_corrections",
+        "record_id": "7086a1c3-504a-4ef1-8fca-097377a608a9",
+        "description": "Created record in stock_corrections",
+        "created_at": "2026-12-09T09:39:40.854315+00:00"
+      },
+      {
+        "id": "a3be4ee1-1b19-43ad-b89b-08edad6ec95f",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "purchase_batches",
+        "record_id": "63c36916-b2fc-45ab-b90f-f26d04f0b934",
+        "description": "Created record in purchase_batches",
+        "created_at": "2026-12-09T09:39:54.824537+00:00"
+      },
+      {
+        "id": "e27a048e-dc94-431c-9430-77f07dec5f07",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "purchase_batches",
+        "record_id": "46c9439d-bc99-476c-b534-053d9b09244a",
+        "description": "Created record in purchase_batches",
+        "created_at": "2026-12-09T09:40:40.641396+00:00"
+      },
+      {
+        "id": "7c87abc7-3ea4-4258-961c-2bf7802708cd",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "sale_records",
+        "record_id": "c3a1fa8a-29e0-432f-87fc-713fc31858b5",
+        "description": "Created record in sale_records",
+        "created_at": "2026-12-09T09:42:04.234701+00:00"
+      },
+      {
+        "id": "ede664bc-c962-435d-a3f8-6d43770488d3",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "purchase_batches",
+        "record_id": "046c6f7c-1d5f-4df0-ab1c-d8d8337acc27",
+        "description": "Created record in purchase_batches",
+        "created_at": "2026-12-09T09:42:43.749512+00:00"
+      },
+      {
+        "id": "86b1c5e3-3ef0-45c6-abce-2d18c7c00a79",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "purchase_batches",
+        "record_id": "c6b57bd9-f6b0-4c38-ad68-3a2203a0f1c4",
+        "description": "Created record in purchase_batches",
+        "created_at": "2026-12-09T11:47:04.638192+00:00"
+      },
+      {
+        "id": "bd777a5c-52a5-4956-a16a-e170b96a2a54",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "purchase_batches",
+        "record_id": "5d93d088-b943-4cfd-bc34-6b6cfdcd7a78",
+        "description": "Created record in purchase_batches",
+        "created_at": "2026-12-09T11:47:15.240122+00:00"
+      },
+      {
+        "id": "b8ab4c50-7f11-4771-8662-3c3cb37a7fd9",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "purchase_batches",
+        "record_id": "ab05aca2-c491-4211-8853-9ac1db15a047",
+        "description": "Created record in purchase_batches",
+        "created_at": "2026-12-09T11:47:23.362541+00:00"
+      },
+      {
+        "id": "b0a7309a-46cd-42ac-8038-c4ad8afe3821",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "sale_records",
+        "record_id": "122bbb70-4b7a-4c62-b404-24a6d614f2d1",
+        "description": "Created record in sale_records",
+        "created_at": "2026-12-09T12:04:29.285592+00:00"
+      },
+      {
+        "id": "33b9cb1a-cf65-4769-9960-a578eaf8f7dc",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "refunds",
+        "record_id": "feb33221-2fcb-4fef-a1fd-ac558fe155a9",
+        "description": "Created record in refunds",
+        "created_at": "2026-12-10T10:17:49.027693+00:00"
+      },
+      {
+        "id": "d6c5abcb-6ccd-4ee8-a3c1-dc1ab5249d83",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "sale_records",
+        "record_id": "c41a5fcd-c71a-436d-b9d6-66680704ad4c",
+        "description": "Created record in sale_records",
+        "created_at": "2026-12-10T10:27:39.430967+00:00"
+      },
+      {
+        "id": "da62be9e-351a-4b2d-a37e-8c24b7bf4a72",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "sale_records",
+        "record_id": "8497a85f-55e3-41c0-8fd5-b5186de82670",
+        "description": "Created record in sale_records",
+        "created_at": "2026-12-10T10:27:49.102647+00:00"
+      },
+      {
+        "id": "3c1df89c-1cf7-4eb9-a4c7-d90ef2f4e013",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "sale_records",
+        "record_id": "b1bc6c7c-1afb-475a-8f49-ee9a5ac9d6c3",
+        "description": "Created record in sale_records",
+        "created_at": "2026-12-10T10:28:07.995785+00:00"
+      },
+      {
+        "id": "e7c1e84f-8a55-4ece-9359-a7a43dd6d230",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "sale_records",
+        "record_id": "ad019860-510c-4bb7-9f06-16644f47f57d",
+        "description": "Created record in sale_records",
+        "created_at": "2026-12-10T10:28:18.083513+00:00"
+      },
+      {
+        "id": "cd195a26-3bd4-42b9-bc2e-d4ae5b1c383d",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "sale_records",
+        "record_id": "004df0ff-159f-43d1-8de4-1a6a07433118",
+        "description": "Created record in sale_records",
+        "created_at": "2026-12-10T10:28:33.420776+00:00"
+      },
+      {
+        "id": "29263857-d0bc-4037-8966-8249ec6101c3",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "sale_records",
+        "record_id": "85efbb3d-16e5-45d7-8840-b0f454f5ebc0",
+        "description": "Created record in sale_records",
+        "created_at": "2026-12-10T10:30:20.076883+00:00"
+      },
+      {
+        "id": "e852bc2c-3162-4e71-b98e-348c7195ef76",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "sale_records",
+        "record_id": "f72c3daa-17a8-405a-abc6-4db76c8776ee",
+        "description": "Created record in sale_records",
+        "created_at": "2026-12-10T10:39:29.493245+00:00"
       }
     ]
   }
