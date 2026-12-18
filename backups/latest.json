@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-17T04:05:54.907Z",
+  "exported_at": "2026-12-18T03:28:04.026Z",
   "tables": {
     "products": [
       {
@@ -6195,6 +6195,30 @@
         "sell_price": 35,
         "sold_at": "2026-12-16",
         "created_at": "2026-12-16T10:53:42.203522+00:00"
+      },
+      {
+        "id": "66f7e733-a588-4f8e-8f6f-b6ba8191ae9a",
+        "variant_id": "f24be110-12bc-42ef-a758-949a47e24113",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-17",
+        "created_at": "2026-12-17T08:23:46.830144+00:00"
+      },
+      {
+        "id": "cb4decb3-b435-4b10-a75a-9f12e4922520",
+        "variant_id": "c1c40bd2-2d6e-41c3-ad69-3c9e3b41b5b4",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-17",
+        "created_at": "2026-12-17T08:24:00.796657+00:00"
+      },
+      {
+        "id": "7779236f-bb01-4023-9a1b-c0c3a090ab52",
+        "variant_id": "dc6b3a4c-5252-43c0-b6ee-c2ee0c031e15",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-17",
+        "created_at": "2026-12-17T08:24:21.419636+00:00"
       }
     ],
     "stock_corrections": [
@@ -15244,6 +15268,33 @@
         "record_id": "a69fe077-6eaa-4aea-91f4-1dd9fa871469",
         "description": "Created record in stock_corrections",
         "created_at": "2026-12-16T11:16:57.870252+00:00"
+      },
+      {
+        "id": "b4c7250e-ecfd-4b1c-a9bc-f221d051b8ea",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "sale_records",
+        "record_id": "66f7e733-a588-4f8e-8f6f-b6ba8191ae9a",
+        "description": "Created record in sale_records",
+        "created_at": "2026-12-17T08:23:46.830144+00:00"
+      },
+      {
+        "id": "0e5ed2b9-d67d-4765-ae00-dead9f412d3a",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "sale_records",
+        "record_id": "cb4decb3-b435-4b10-a75a-9f12e4922520",
+        "description": "Created record in sale_records",
+        "created_at": "2026-12-17T08:24:00.796657+00:00"
+      },
+      {
+        "id": "eb909706-af71-410e-a9fd-bd467843679d",
+        "user_id": "8dbf0b16-b0c8-4b18-a8ff-713b39941f63",
+        "action": "INSERT",
+        "table_name": "sale_records",
+        "record_id": "7779236f-bb01-4023-9a1b-c0c3a090ab52",
+        "description": "Created record in sale_records",
+        "created_at": "2026-12-17T08:24:21.419636+00:00"
       }
     ]
   }
