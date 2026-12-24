@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-23T04:15:48.146Z",
+  "exported_at": "2026-12-24T04:23:12.162Z",
   "tables": {
     "products": [
       {
@@ -6955,6 +6955,94 @@
         "sell_price": 35,
         "sold_at": "2026-12-22",
         "created_at": "2026-12-22T14:23:36.020523+00:00"
+      },
+      {
+        "id": "9ebe18a7-8fdc-4481-9d3e-73a46ada8c3e",
+        "variant_id": "4b4b35be-13f2-4329-a8d2-c227065aa56d",
+        "quantity": 2,
+        "sell_price": 35,
+        "sold_at": "2026-12-23",
+        "created_at": "2026-12-23T09:01:40.907052+00:00"
+      },
+      {
+        "id": "9b71fdca-657f-453d-aa05-825260d02c1b",
+        "variant_id": "3fe708f9-5f0e-44a6-95a2-e9dd4132c7a9",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-23",
+        "created_at": "2026-12-23T09:02:05.011938+00:00"
+      },
+      {
+        "id": "3ca375f8-53c5-4094-8395-cd5cd02f2902",
+        "variant_id": "cd586619-b837-44da-b6ed-c89462094c1d",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-23",
+        "created_at": "2026-12-23T09:02:18.15384+00:00"
+      },
+      {
+        "id": "15059169-eef8-42e3-af75-ccd6c73bc2d4",
+        "variant_id": "4609143a-1c77-470a-9237-3d9f33c1d309",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-23",
+        "created_at": "2026-12-23T09:02:44.835891+00:00"
+      },
+      {
+        "id": "fab840ff-3c37-4b97-93f0-ed196c569fb0",
+        "variant_id": "3ee78308-d038-4525-89e8-acadcdaaba18",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-23",
+        "created_at": "2026-12-23T09:15:07.819073+00:00"
+      },
+      {
+        "id": "11d316f7-7d67-4b78-b1b6-134c75e3bd55",
+        "variant_id": "4d6f96d4-d46e-403d-a40e-321ddfde8a0f",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-23",
+        "created_at": "2026-12-23T09:23:07.153369+00:00"
+      },
+      {
+        "id": "4253f3d0-efa7-4e33-812d-ac82def051a6",
+        "variant_id": "6fa86f24-209b-4691-aa5a-8e82d4be7010",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-23",
+        "created_at": "2026-12-23T09:29:18.443551+00:00"
+      },
+      {
+        "id": "e2ce0a67-515c-4d6c-8ef8-47241235c6db",
+        "variant_id": "cd586619-b837-44da-b6ed-c89462094c1d",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-23",
+        "created_at": "2026-12-23T09:29:35.719028+00:00"
+      },
+      {
+        "id": "a21516c8-b334-4244-bf6e-8cd3cecbe5e0",
+        "variant_id": "a1ec4215-ca01-4000-ba33-674381128c74",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-23",
+        "created_at": "2026-12-23T09:30:01.878849+00:00"
+      },
+      {
+        "id": "8bc5f6a5-f6fe-4c5f-b8dc-be132c5cf53f",
+        "variant_id": "7ef99b58-4909-4927-8554-d648ee2b8f0a",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-23",
+        "created_at": "2026-12-23T09:30:13.572231+00:00"
+      },
+      {
+        "id": "8f7568b0-5775-44c3-a26b-7a1ca4c23819",
+        "variant_id": "3eea9ce8-a728-4bdf-8317-998b079bee56",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-23",
+        "created_at": "2026-12-23T09:43:04.056717+00:00"
       }
     ],
     "stock_corrections": [
@@ -8116,6 +8204,26 @@
         "reason": null,
         "refunded_at": "2026-12-22",
         "created_at": "2026-12-22T14:19:08.007066+00:00"
+      },
+      {
+        "id": "674ef7d0-724c-4b0c-a2f3-ec9a9145df29",
+        "sale_record_id": "3b12fb19-0d16-4cb2-8781-948e5132868a",
+        "variant_id": "6fa86f24-209b-4691-aa5a-8e82d4be7010",
+        "quantity": 1,
+        "refund_price": 35,
+        "reason": null,
+        "refunded_at": "2026-12-23",
+        "created_at": "2026-12-23T09:40:58.684171+00:00"
+      },
+      {
+        "id": "f8e59a2e-1903-4ce7-80da-7502e2441ce6",
+        "sale_record_id": "8de85bfc-af01-4dcc-bfc3-527000291601",
+        "variant_id": "3f52ae25-87fa-470b-8b8c-b8bdf39f267b",
+        "quantity": 1,
+        "refund_price": 35,
+        "reason": null,
+        "refunded_at": "2026-12-23",
+        "created_at": "2026-12-23T09:43:40.3286+00:00"
       }
     ],
     "audit_log": [
