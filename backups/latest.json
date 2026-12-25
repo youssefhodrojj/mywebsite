@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-24T04:23:12.162Z",
+  "exported_at": "2026-12-25T04:01:45.191Z",
   "tables": {
     "products": [
       {
@@ -7043,6 +7043,22 @@
         "sell_price": 35,
         "sold_at": "2026-12-23",
         "created_at": "2026-12-23T09:43:04.056717+00:00"
+      },
+      {
+        "id": "61511524-f747-400a-80bf-5cb0bebefd47",
+        "variant_id": "642f4eec-bf01-412b-b343-4f557a76ae31",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-23",
+        "created_at": "2026-12-24T08:33:37.145366+00:00"
+      },
+      {
+        "id": "e3f181f2-b161-4f01-ae67-9a174a9daae2",
+        "variant_id": "6ed2f0cc-ffe7-4378-bfa2-80fa53067f73",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-24",
+        "created_at": "2026-12-24T08:33:52.823657+00:00"
       }
     ],
     "stock_corrections": [
