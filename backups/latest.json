@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-26T03:59:58.296Z",
+  "exported_at": "2026-12-27T03:42:57.735Z",
   "tables": {
     "products": [
       {
@@ -3185,6 +3185,54 @@
         "cost_price": 25,
         "purchased_at": "2026-12-25",
         "created_at": "2026-12-25T10:11:38.230248+00:00"
+      },
+      {
+        "id": "ffe447dd-5f89-4965-a85b-92df5970eb11",
+        "variant_id": "3eea9ce8-a728-4bdf-8317-998b079bee56",
+        "quantity": 1,
+        "cost_price": 25,
+        "purchased_at": "2026-12-26",
+        "created_at": "2026-12-26T10:05:24.195524+00:00"
+      },
+      {
+        "id": "c74cbb02-9c17-4f62-b506-41748dede5e1",
+        "variant_id": "4b4b35be-13f2-4329-a8d2-c227065aa56d",
+        "quantity": 3,
+        "cost_price": 25,
+        "purchased_at": "2026-12-26",
+        "created_at": "2026-12-26T10:05:45.125619+00:00"
+      },
+      {
+        "id": "3b7d6f0e-8a70-44d9-aaeb-685376427748",
+        "variant_id": "fcf11528-4964-4a94-a9ce-15b015762457",
+        "quantity": 1,
+        "cost_price": 25,
+        "purchased_at": "2026-12-26",
+        "created_at": "2026-12-26T10:05:55.148907+00:00"
+      },
+      {
+        "id": "d5475379-6326-44e6-a344-08fca7bac31a",
+        "variant_id": "f158e457-68f5-4b98-9c74-09ecbc420af0",
+        "quantity": 2,
+        "cost_price": 25,
+        "purchased_at": "2026-12-26",
+        "created_at": "2026-12-26T10:06:10.422691+00:00"
+      },
+      {
+        "id": "5f6bec6c-797d-40a2-8b30-e1f666f987a0",
+        "variant_id": "c1c40bd2-2d6e-41c3-ad69-3c9e3b41b5b4",
+        "quantity": 1,
+        "cost_price": 25,
+        "purchased_at": "2026-12-26",
+        "created_at": "2026-12-26T10:06:48.922894+00:00"
+      },
+      {
+        "id": "9aa57474-7cee-45ca-87a8-0aa388049a7e",
+        "variant_id": "f158e457-68f5-4b98-9c74-09ecbc420af0",
+        "quantity": 10,
+        "cost_price": 25,
+        "purchased_at": "2026-12-26",
+        "created_at": "2026-12-26T10:21:54.493145+00:00"
       }
     ],
     "sale_records": [
