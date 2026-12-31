@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-30T04:25:16.583Z",
+  "exported_at": "2026-12-31T04:35:04.535Z",
   "tables": {
     "products": [
       {
@@ -7195,6 +7195,102 @@
         "sell_price": 35,
         "sold_at": "2026-12-25",
         "created_at": "2026-12-25T10:23:13.490142+00:00"
+      },
+      {
+        "id": "5c08c667-bfa5-47fb-ac8e-80d760fdfdd1",
+        "variant_id": "f158e457-68f5-4b98-9c74-09ecbc420af0",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-30",
+        "created_at": "2026-12-30T08:22:38.484439+00:00"
+      },
+      {
+        "id": "83a1f2f8-3785-46f4-97a5-86a1dfa99fae",
+        "variant_id": "6ed2f0cc-ffe7-4378-bfa2-80fa53067f73",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-30",
+        "created_at": "2026-12-30T08:22:49.459793+00:00"
+      },
+      {
+        "id": "4cfcc92d-a3ac-468a-bb5c-b832afbe3c75",
+        "variant_id": "334e772e-d9e7-4f7a-8950-a873940fae55",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-30",
+        "created_at": "2026-12-30T08:23:08.091652+00:00"
+      },
+      {
+        "id": "6094a0c0-70c0-402b-a32a-6a1c3a9337b4",
+        "variant_id": "0333f217-2a21-4854-837e-d3f952b6e9c9",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-30",
+        "created_at": "2026-12-30T08:23:17.499786+00:00"
+      },
+      {
+        "id": "e4c4bdfc-b3e2-4879-a15e-9f4c8c017312",
+        "variant_id": "642f4eec-bf01-412b-b343-4f557a76ae31",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-30",
+        "created_at": "2026-12-30T08:23:31.931222+00:00"
+      },
+      {
+        "id": "ccd5fa24-ff81-4304-a1f8-6334c34a4e1d",
+        "variant_id": "0dce2a47-be9c-4e10-b223-0a2164e04586",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-30",
+        "created_at": "2026-12-30T08:23:43.262871+00:00"
+      },
+      {
+        "id": "82a8b63f-145d-4ef1-ac5f-a25f639b57bc",
+        "variant_id": "b226c57c-46eb-4156-8cc6-24cbe8c59abd",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-30",
+        "created_at": "2026-12-30T09:50:14.741532+00:00"
+      },
+      {
+        "id": "5c1e1247-d087-4643-bf8b-c602b72982e8",
+        "variant_id": "dc6b3a4c-5252-43c0-b6ee-c2ee0c031e15",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-30",
+        "created_at": "2026-12-30T09:50:22.447163+00:00"
+      },
+      {
+        "id": "bb2da395-83ee-4e43-bf71-c7e9b50918ac",
+        "variant_id": "0dce2a47-be9c-4e10-b223-0a2164e04586",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-30",
+        "created_at": "2026-12-30T09:50:38.239694+00:00"
+      },
+      {
+        "id": "17df171d-9d65-469f-848c-3e024be06033",
+        "variant_id": "fcf11528-4964-4a94-a9ce-15b015762457",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-30",
+        "created_at": "2026-12-30T09:51:00.052392+00:00"
+      },
+      {
+        "id": "e065914d-ca72-4fd3-8940-26d63d3eb38a",
+        "variant_id": "8c4ffbe5-73b6-4dd2-8f1d-4649bbff1113",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-30",
+        "created_at": "2026-12-30T09:51:12.847213+00:00"
+      },
+      {
+        "id": "aeecb706-5087-4b0f-8f7f-539437da78b6",
+        "variant_id": "3eea9ce8-a728-4bdf-8317-998b079bee56",
+        "quantity": 1,
+        "sell_price": 35,
+        "sold_at": "2026-12-30",
+        "created_at": "2026-12-30T09:51:24.977144+00:00"
       }
     ],
     "stock_corrections": [
