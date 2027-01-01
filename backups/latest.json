@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-31T04:35:04.535Z",
+  "exported_at": "2027-01-01T04:50:40.686Z",
   "tables": {
     "products": [
       {
@@ -8472,6 +8472,86 @@
         "reason": null,
         "refunded_at": "2026-12-23",
         "created_at": "2026-12-23T09:43:40.3286+00:00"
+      },
+      {
+        "id": "ca261e49-6d70-45fd-b645-8fd24e694795",
+        "sale_record_id": "e7d7ffa6-619f-42d0-9ea8-2e6d128cde99",
+        "variant_id": "642f4eec-bf01-412b-b343-4f557a76ae31",
+        "quantity": 1,
+        "refund_price": 35,
+        "reason": null,
+        "refunded_at": "2026-12-31",
+        "created_at": "2026-12-31T07:54:07.083057+00:00"
+      },
+      {
+        "id": "169cd065-aae5-4fc8-8aa0-43160f97b8b9",
+        "sale_record_id": "392a0d54-750f-4b7e-9cab-0239ebd9d884",
+        "variant_id": "dc6b3a4c-5252-43c0-b6ee-c2ee0c031e15",
+        "quantity": 1,
+        "refund_price": 35,
+        "reason": null,
+        "refunded_at": "2026-12-31",
+        "created_at": "2026-12-31T07:54:48.937969+00:00"
+      },
+      {
+        "id": "017e3501-d2d6-47e0-b466-a326f4a88c9a",
+        "sale_record_id": "98d117f2-f147-4026-a460-f9ed52ab65d9",
+        "variant_id": "a1ec4215-ca01-4000-ba33-674381128c74",
+        "quantity": 1,
+        "refund_price": 35,
+        "reason": null,
+        "refunded_at": "2026-12-31",
+        "created_at": "2026-12-31T07:55:15.088457+00:00"
+      },
+      {
+        "id": "ecd05961-87ec-4790-9651-00b5cef600d7",
+        "sale_record_id": "41c1a5cc-2612-455f-a386-ff102dbeb649",
+        "variant_id": "0333f217-2a21-4854-837e-d3f952b6e9c9",
+        "quantity": 1,
+        "refund_price": 35,
+        "reason": null,
+        "refunded_at": "2026-12-31",
+        "created_at": "2026-12-31T07:55:45.444193+00:00"
+      },
+      {
+        "id": "6aa2fac0-c1b2-4c7d-87c8-2e6e633653d8",
+        "sale_record_id": "66f7e733-a588-4f8e-8f6f-b6ba8191ae9a",
+        "variant_id": "f24be110-12bc-42ef-a758-949a47e24113",
+        "quantity": 1,
+        "refund_price": 35,
+        "reason": null,
+        "refunded_at": "2026-12-31",
+        "created_at": "2026-12-31T07:56:28.329484+00:00"
+      },
+      {
+        "id": "b0643d4e-f08c-4456-a8dd-192743c83cb9",
+        "sale_record_id": "a6209e61-169c-4043-a676-9d26a0a9b4f4",
+        "variant_id": "3fe708f9-5f0e-44a6-95a2-e9dd4132c7a9",
+        "quantity": 1,
+        "refund_price": 35,
+        "reason": null,
+        "refunded_at": "2026-12-31",
+        "created_at": "2026-12-31T07:57:23.439995+00:00"
+      },
+      {
+        "id": "95f976ad-9a5b-4975-92ca-7ede4d01b9dd",
+        "sale_record_id": "6334066b-e1ea-4b6e-97d7-66a680441706",
+        "variant_id": "b226c57c-46eb-4156-8cc6-24cbe8c59abd",
+        "quantity": 1,
+        "refund_price": 35,
+        "reason": null,
+        "refunded_at": "2026-12-31",
+        "created_at": "2026-12-31T08:02:04.959794+00:00"
+      },
+      {
+        "id": "fa924fcb-d0e7-41f4-a325-6f13853e03c0",
+        "sale_record_id": "17df171d-9d65-469f-848c-3e024be06033",
+        "variant_id": "fcf11528-4964-4a94-a9ce-15b015762457",
+        "quantity": 1,
+        "refund_price": 35,
+        "reason": null,
+        "refunded_at": "2026-12-31",
+        "created_at": "2026-12-31T08:29:11.874582+00:00"
       }
     ],
     "audit_log": [
